@@ -1,3 +1,5 @@
+
+
 # osv2mov
 
 A CLI tool for extracting various files from OSV files created by DJI OSMO 360.
@@ -6,7 +8,7 @@ A CLI tool for extracting various files from OSV files created by DJI OSMO 360.
 
 - OSV is ISO-BMFF(MP4/MOV) compatible, containing two HEVC fisheye videos, AAC audio, thumbnails, and multiple data tracks
 - **Default**: Outputs MOV files with audio embedded without quality degradation
-- **Optional**: Extract video/audio separately without recompression (`-c copy`)
+- **Optional**: Extract video/audio separately without recompression (`-s` or `--separate`)
 - Data track extraction (`djmd`/`dbgi`) with 2 modes:
   - raw: Raw binary (.bin)
   - decode: Generic Protobuf wire format decoding → CSV (channel-specific time series data)
